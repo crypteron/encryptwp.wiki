@@ -11,3 +11,11 @@
 # Beta Testing
 
 **EncryptWP** is currently undergoing beta testing. Do not use it on a production website and be sure to take a backup of your database before installing.
+
+We would love your feedback including:
+
+* How easy is it to install and setup?
+* Any performance issues?
+* Are you seeing any encrypted text on the front end or within the admin dashboard?
+* Are you receiving any error messages or emails?
+* Does the bulk encryption / decryption time out or fail?
