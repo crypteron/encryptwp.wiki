@@ -7,3 +7,7 @@
 * Searchable encryption support on exact text queries
 * Bulk encryption and decryption of existing data
 * Tamper protection and notification
+
+# Download
+
+**EncryptWP** is currently undergoing beta testing. If you'd like to test it out yourself, please visit our [EncryptWP Beta Testing homepage](https://www.crypteron.com/encryptwp/beta/).
