@@ -8,6 +8,6 @@
 * Bulk encryption and decryption of existing data
 * Tamper protection and notification
 
-# Download
+# Beta Testing
 
-**EncryptWP** is currently undergoing beta testing. If you'd like to test it out yourself, please visit our [EncryptWP Beta Testing homepage](https://www.crypteron.com/encryptwp/beta/).
+**EncryptWP** is currently undergoing beta testing. Do not use it on a production website and be sure to take a backup of your database before installing.
